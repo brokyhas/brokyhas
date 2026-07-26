@@ -1,6 +1,6 @@
 # ¡Hola! Soy Broky 👋
 
-Estudiante universitario (3er semestre), en formación como desarrollador. Aprendiendo **Python** y explorando **administración y mantenimiento de servidores**.
+Estudiante universitario (2er semestre), en formación como desarrollador. Aprendiendo **Python** y explorando **administración y mantenimiento de servidores**.
 
 - 🎓 Estudiante — 2er semestre
 - 🐍 Aprendiendo Python: proyectos y pequeñas automatizaciones
