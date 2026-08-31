@@ -2,7 +2,7 @@
 
 Estudiante universitario (2er semestre), en formación como desarrollador. Aprendiendo **Python** y explorando **administración y mantenimiento de servidores**.
 
-- 🎓 Estudiante — 2er semestre
+
 - 🐍 Aprendiendo Python: proyectos y pequeñas automatizaciones
 - 🖥️ Explorando configuración y mantenimiento de servidores
 - 🌱 Siempre con ganas de aprender cosas nuevas
